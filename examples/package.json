@@ -1,0 +1,17 @@
+{
+  "name": "russian-flags-regions-example",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1 --open",
+    "build": "vite build",
+    "preview": "vite preview --host 127.0.0.1 --open"
+  },
+  "dependencies": {
+    "@russian-flags/regions": "file:.."
+  },
+  "devDependencies": {
+    "vite": "^8.0.16"
+  }
+}
