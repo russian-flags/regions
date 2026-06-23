@@ -1,7 +1,7 @@
 {
   "name": "@russian-flags/regions",
-  "version": "1.0.0",
-  "description": "ES modules and lazy loaders for SVG flags of Russian regions.",
+  "version": "1.0.1",
+  "description": "SVG flags of Russian regions for JavaScript and TypeScript: ESM imports, lazy loaders, metadata, and ISO 3166-2 region codes.",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/russian-flags/regions.git"
@@ -77,14 +77,23 @@
     "example:build": "npm --prefix examples run build"
   },
   "keywords": [
+    "russian-flags",
+    "russian-region-flags",
+    "russia-region-flags",
+    "regional-flags",
+    "region-flags",
+    "flags-of-russia",
+    "svg-flags",
     "russian-regions",
-    "regions",
-    "rf",
+    "russia-regions",
+    "iso-3166-2",
     "russia",
+    "russian",
     "flags",
     "svg",
-    "esm",
-    "lazy-loading"
+    "typescript",
+    "javascript",
+    "esm"
   ],
   "license": "SEE LICENSE IN LICENSE",
   "devDependencies": {
