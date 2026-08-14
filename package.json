@@ -1,6 +1,6 @@
 {
   "name": "@russian-flags/regions",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "SVG flags of Russian regions for JavaScript and TypeScript: ESM imports, lazy loaders, metadata, and ISO 3166-2 region codes.",
   "repository": {
     "type": "git",
